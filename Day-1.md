@@ -1,0 +1,4 @@
+- We received all of our materials
+- We learnt Soldering and soldered on a PCB
+- We learnt Woodworking and made a jigsaw puzzle
+- We got introduced to GitHub
