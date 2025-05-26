@@ -1,13 +1,11 @@
 ## 📌 Project Title
 
-> _Write the name of your project here._  
-> _Example: “Smart Composting System”_
+> __ Safety Patrol Rover __
 
 ---
 
 ## ❓ Problem Statement
 
-> _Briefly describe the problem you're solving and why it matters._  
-> _Example: “Urban homes lack consistent plant care when owners are away. This system automates watering based on soil moisture levels.”_
+> _ During skiing or mountain climbing, accidents occur and victims our unable to receive help because SOS calls don't pass through in high mountain regions_
 
 ---
