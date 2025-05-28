@@ -1,6 +1,6 @@
 ## 💡 Solution Overview
 
-> _Summarise how your project solves the problem using technology/design._
+Using technology and design our rover will help multiple people in need and eventually save their lives. 
 
 ---
 
