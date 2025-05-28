@@ -1,2 +1,2 @@
 - We wrote the code for our motor.
-- We started to create a prototype.
+- We created an app for the rover.
