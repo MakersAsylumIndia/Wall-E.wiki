@@ -1,4 +1,1 @@
-- We received all of our materials
-- We learnt Soldering and soldered on a PCB
-- We learnt Woodworking and made a jigsaw puzzle
-- We got introduced to GitHub
+1. We created a 2D Cad model of the base and sides of our rover.
