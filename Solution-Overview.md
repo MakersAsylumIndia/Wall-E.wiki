@@ -1,6 +1,6 @@
 ## 💡 Solution Overview
 
-Using technology and design our rover will help multiple people in need and eventually save their lives. 
+This rover named the Res-Q will help enhance multiple rescue services in efficiency. It will aid the person in need with basic first-aid and a camera as well as a radio to help the person in need and the rescue service stay in contact while the human responder arrives. 
 
 ---
 
