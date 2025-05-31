@@ -1,0 +1,2 @@
+- We worked on our pitch prep.
+- We double checked everything.
